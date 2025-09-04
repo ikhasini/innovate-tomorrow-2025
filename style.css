@@ -1,0 +1,99 @@
+/* General Styles */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Hero Section */
+.hero {
+  background: url(Images/bg.jpg) no-repeat center center/cover;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+.hero h1 {
+  font-size: 3rem;
+}
+.hero p {
+  font-size: 1.2rem;
+}
+.btn {
+  background: #ff6f61;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 5px;
+  display: inline-block;
+  margin-top: 15px;
+}
+.btn:hover {
+  background: #ff3b2f;
+}
+
+/* About Section */
+.about {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+/* Speakers Section */
+.speakers {
+  padding: 50px 20px;
+  background: #f9f9f9;
+}
+.speaker-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+.speaker {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.speaker img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Schedule */
+.schedule {
+  padding: 50px 20px;
+}
+.schedule ul {
+  list-style: none;
+  padding: 0;
+}
+.schedule li {
+  padding: 10px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Sponsors */
+.sponsors {
+  text-align: center;
+  padding: 50px 20px;
+  background: #f9f9f9;
+}
+.sponsor-logos img {
+  width: 150px;
+  margin: 10px;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+footer a {
+  color: #ff6f61;
+  text-decoration: none;
+}
