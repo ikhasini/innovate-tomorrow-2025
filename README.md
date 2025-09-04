@@ -28,6 +28,26 @@ This project demonstrates my understanding of **HTML, CSS, and JavaScript**.
    ```bash
    git clone https://github.com/ikhasini/innovate-tomorrow-2025.git
 
-Navigate to the Project Folder
-
+2. Navigate to the Project Folder
 cd Innovate-tomorrow-2025
+
+3. Open the Website
+Simply open index.html in your browser.
+No additional setup is required.
+
+🔗 Deployment
+
+This project is deployed using Vercel.
+👉 Live Demo: https://v0.app/chat/innovate-tomorrow-landing-page-cxJ39JHhp0X
+
+Challenges I Faced
+- First time working with CSS layouts (Flexbox & Grid).
+- Learning how to structure a complete webpage with multiple sections.
+- Implementing a JavaScript countdown timer from scratch.
+
+Created by Hasini I K
+📧 Email: hasinikumarasamy@gmail.com
+🔗 GitHub Profile Link: https://github.com/ikhasini
+
+
+
